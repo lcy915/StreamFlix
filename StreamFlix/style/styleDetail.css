@@ -1,0 +1,171 @@
+.movie-detail {
+    display: flex;
+    align-items: flex-start;
+    padding: 50px;
+    max-width: 1200px;
+    margin: 100px;
+}
+
+.backdrop-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1500px;
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: -1;
+    opacity: 0.5;
+}
+
+.poster-box-movie-poster {
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+    margin-right: 20px;
+}
+
+.img-cover {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.detail-content {
+    max-width: 800px;
+    padding: 20px;
+    background-color: rgba(28, 28, 30, 0.8); /* Slightly transparent background */
+    border-radius: 10px;
+}
+
+.heading {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.meta-list {
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.meta-item {
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.meta-item img {
+    margin-right: 5px;
+}
+
+.seperator {
+    width: 2px;
+    height: 20px;
+    background-color: #f39c12;
+    margin: 0 2px;
+}
+
+.genre {
+    font-size: 1.1rem;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+
+.overview {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.detail-list {
+    margin-bottom: 20px;
+}
+
+.list-item {
+    margin-bottom: 10px;
+}
+
+.list-name {
+    font-weight: bold;
+    color: #f39c12;
+    margin-bottom: 5px;
+}
+
+.title-wrapper {
+    margin-top: 30px;
+}
+
+.title-large {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #f39c12;
+}
+
+.slider-list {
+    margin-top: 20px;
+}
+
+.video-card {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    margin-right: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.blurred-video-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.blurred-video {
+    filter: blur(10px);
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+.blur-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 18px;
+    text-align: center;
+    padding: 20px;
+}
+
+.blur-overlay p {
+    margin-bottom: 20px;
+}
+
+.add-to-cart {
+    margin-top: 20px; /* Adjust margin as needed */
+    text-align: left;
+}
+
+.add-to-cart-button {
+    background-color: #f80000; /* Button background color */
+    color: #fff; /* Text color */
+    border: none; /* Remove default border */
+    padding: 10px 20px; /* Button padding */
+    font-size: 16px; /* Button font size */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s ease; /* Smooth background transition */
+}
+
+.add-to-cart-button:hover {
+    background-color: #ffbb10; /* Darker shade on hover */
+}

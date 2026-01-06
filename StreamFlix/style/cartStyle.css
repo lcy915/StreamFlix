@@ -1,0 +1,102 @@
+/* Basic styling for cart page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cart container styling */
+.cart-container {
+    width: 50%;
+    margin: 20px auto;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Title section */
+.cart-header {
+    background-color: #f9a825;
+    padding: 10px;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+}
+
+/* Product table styling */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cart-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.cart-item .product-name {
+    flex-grow: 1;
+    font-size: 16px;
+    color: black;
+}
+
+.cart-item .product-price {
+    color: red;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Remove button (trash icon) */
+.cart-item .remove-btn {
+    color: red;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Total price styling */
+.total-price {
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: red;
+}
+
+.checkout-btn {
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50%;
+    font-size: 18px;
+    margin-top: 20px;
+    box-shadow: none; /* Removes shadow */
+}
+
+/* On hover, slightly change the button color */
+.checkout-btn:hover {
+    background-color: #218838;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.remove-btn:hover {
+    color: darkred;
+}
